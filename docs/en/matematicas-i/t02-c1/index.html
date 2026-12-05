@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Computing without rounding: radicals · GinCol Lab teacher sheet</title>
+<meta name="description" content="Teacher sheet for «Computing without rounding: radicals» (Mathematics I · 1st year of Bachillerato · Topic 2: Computing with real numbers · Class 1 of 5): objective, curriculum, typical mistakes, solutions and a classroom activity.">
+<link rel="icon" href="../../../assets/buho.png">
+<link rel="stylesheet" href="../../../assets/aula.css">
+</head>
+<body>
+<header class="cabeza"><div class="dentro">
+  <a href="../../../en/"><img src="../../../assets/buho.png" alt="GinCol Lab"></a>
+  <div><a class="marca" href="../../../en/">GinCol Lab · Aula</a><div class="lema">Teacher sheets</div></div>
+</div></header>
+<main>
+<div class="miga"><a href="../../../en/matematicas-i/">Mathematics I</a> · 1st year of Bachillerato · Topic 2: Computing with real numbers · Class 1 of 5 · With Ximena</div>
+<h1>Computing without rounding: radicals</h1>
+<div class="botones"><a class="boton" href="https://youtu.be/Ld745n1rxzY">Watch the class on YouTube (in Spanish, with English subtitles)</a><a class="boton claro" href="teacher-sheet.pdf">Download the sheet (PDF)</a><a class="boton claro" href="student-sheet.pdf">Student worksheet (PDF)</a><a class="boton claro" href="https://agora.gincol.com/c/profesorado">Discuss it with other teachers in the Ágora (in Spanish)</a><a class="boton claro" href="../../../matematicas-i/t02-c1/" hreflang="es">Versión en español</a></div>
+
+<h2>In a nutshell</h2>
+<p>The class asks <strong>why an exponent that is a fraction gives a root</strong>. First, it says what the topic is about. √2 is not a fraction (class 2 of topic 1), so it can never be written out in full with digits: cut off at 1.41, squaring it gives 1.9881, not 2. That is why the topic computes in two ways: the exact way, keeping the root as it is and operating with its rules (classes 1 to 3), and the approximate way, with digits and knowing how wrong we are (classes 4 and 5). Today, the exact way.</p>
+<p>Next, in a minute, the three exercises from the last class of topic 1 are corrected, each with its question in view. The hook is an experiment with the calculator that students have in their hands: <strong>9^0.5</strong>. Before pressing equals, they predict the result; it comes out as 3: not half of 9, but its square root. With 16 it gives 4, and with 2 it gives √2. But an exponent counts how many times a number is used in a multiplication: <strong>what does it mean to use a 9 half a time?</strong></p>
+<p>To answer that, two things are needed, and the class gives them in this order:</p>
+<ul>
+<li><strong>What a root is</strong>, with its box from the moment it appears, written the same way as the examples (√9 = 3 because 3² = 9): ⁿ√a = b because bⁿ = a, and with n even, a ≥ 0 and b ≥ 0. With it go:</li>
+<li>its names: radical, index and radicand;</li>
+<li>the mistake √9 = ±3. A symbol names a single number: otherwise, what would √9 + 1 be?;</li>
+<li>and when it exists: √(−9) is not real; ∛(−8) = −2 is.</li>
+<li><strong>The product rule for powers</strong>, retrieved from class 5 of topic 1 with a question: 5² · 5⁴ = 5⁶. It goes into a <strong>column of rules</strong> that stays for the whole class and lights up the one used at each step.</li>
+</ul>
+<p>With those two things, the class reaches the answer:</p>
+<ul>
+<li>You can only count in whole ones, so 5^(1/2) cannot be counted. But <strong>the rule of adding exponents can be used with a half</strong>. Students bet on what goes in 5^□ · 5^□ = 5¹: a half. So 5^(1/2) · 5^(1/2) = 5, and it is positive, like the other powers of 5. Just below, in the same form, the definition of the root: √5 · √5 = 5, and √5 is positive. The two lines say the same thing: 5^(1/2) = √5.</li>
+<li>The same with a third, with the same two lines: 8^(1/3) · 8^(1/3) · 8^(1/3) = 8¹ = 8, and below, ∛8 · ∛8 · ∛8 = 8. So 8^(1/3) = ∛8 = 2. With both cases in view, a^(1/2) = √a and a^(1/3) = ∛a, the general case: a^(1/n) = ⁿ√a. That answers the question, applying the rule to the number from the experiment: 9^0.5 = 9^(1/2) = √9 = 3. An exponent such as a half, or a third, gives a root because that is what comes out of adding the exponents; for any fraction, the class answers it in full in "Two thirds as an exponent".</li>
+<li>A reflection: the same reasoning gives 5⁰ = 1, because 5⁰ · 5³ = 5³. Students bring it from ESO, and class 5 of topic 1 used it to say that logₐ 1 = 0: now they know where it comes from. When counting is not enough, the rule says what it is worth.</li>
+<li>The power of a power, counting twos, leads to a^(m/n) = ⁿ√(aᵐ) = (ⁿ√a)ᵐ. 8^(2/3) = 4 by both routes, and a "your turn" with 27^(2/3).</li>
+<li>Newton was already writing it this way in a letter of 1676, which is shown on its printed page.</li>
+<li>The last condition, <strong>the positive base</strong>, with its reason: (−8)^(1/3) = −2, but (−8)^(2/6) = ⁶√64 = 2. The same exponent would give two results.</li>
+</ul>
+<p>At the end, what it is for. First, computing without rounding, which is what the topic is about: √2 · √2 = 2^(1/2 + 1/2) = 2, exactly, whereas cut off at 1.41 it gives 1.9881. And in other sciences: Kepler's third law, T = d^(3/2), with an example (a planet nine times farther from the Sun than the Earth takes (√9)³ = 27 years), and the frets of a guitar, only mentioned, which belong to class 2.</p>
+<p><strong>Objective.</strong> By the end, students will know what the nth root of a number is and when it exists. They will be able to explain why a power with a fractional exponent is a root, a^(1/n) = ⁿ√a and a^(m/n) = ⁿ√(aᵐ), with a positive base. And they will be able to use the rules of powers to compute with roots without rounding.</p>
+<p><strong>How it was made.</strong> With the channel's method:</p>
+<ul>
+<li>each rule in its box, in words and in symbols, said slowly and before it is used (ADR-144);</li>
+<li>a single path from the question to the answer (ADR-188);</li>
+<li>the mathematics first, and the application at the end and brief (ADR-145 and 151);</li>
+<li>the solutions to the previous class, in about a minute (ADR-148).</li>
+</ul>
+<p>The whole topic was designed before anything was written. It was checked against Royal Decree 243/2022, six autonomous communities and nine textbook series, and divided into five classes so that none carries more than five boxed rules. Before designing this class, the best videos on the topic were watched:</p>
+<ul>
+<li>from Eddie Woo comes the column of rules that light up;</li>
+<li>from Andy Math and Art of Problem Solving, the empty box for the exponent before it is filled.</li>
+</ul>
+<p>In Spanish, the explanations available take for granted what they set out to prove.</p>
+<p>The class was completely remade after its first draft. That draft opened with the 1986 paper-size standard from the BOE. On seeing it, Ginés, who runs the channel, noticed four things:</p>
+<ul>
+<li>that the class began "without making clear what the topic is about";</li>
+<li>that the BOE page at the start made no sense to a student;</li>
+<li>that the boxes were badly aligned;</li>
+<li>and that the voice went too fast.</li>
+</ul>
+<p>The new class opens by saying what the topic is about and puts the hook in the students' hands (their calculator). The voice has the same pauses as the rest of the channel's teachers, and only the detailed steps go 10% slower.</p>
+<p>Its second draft changed in two ways. The reflection said that the meaning of 5^(1/2) "is decided" so that the rule "still holds", and put that way it sounded arbitrary, or circular: Ginés did not buy it. It was recast as a deduction, and the reflection rested on something students already know, 5⁰ = 1. And the application of the folded A4 sheet came out, which Ginés found muddled.</p>
+<p>The third draft simplified it, because Ginés still found that deduction confusing: "it looks like an ad hoc explanation, not something mathematical", and, of the two candidates with the sign deduced from a quarter, "there's stuff that isn't needed". Now the reason is a chain of calculations, the same with 5 and with 8, with no counterexample and without deducing the sign, which moves to "In depth". The root box is written the same way as the examples before it, ⁿ√a = b because bⁿ = a, because (ⁿ√a)ⁿ = a, although it says the same thing, "doesn't seem to apply" to √9 = 3 because 3² = 9.</p>
+<p>The fourth draft made the last step visible. Ginés could not see why 8^(1/3) = ∛8 followed from 8^(1/3) · 8^(1/3) · 8^(1/3) = 8: "there's one more step missing, maybe a line with the root of 8 multiplied three times and equal to 8". Now, under each chain goes the definition of the root in the same form (∛8 · ∛8 · ∛8 = 8), and the two lines say the same thing. The general case is read as it stands, with its two cases above it, without "n times one over n is one". And the answer to the calculator applies the rule, 9^0.5 = 9^(1/2) = √9 = 3, without repeating the deduction. The independent review added two things: "√5 &gt; 0" under its line, in the same column as "5^(1/2) &gt; 0", because without the sign −√5 would also satisfy both lines; and a separate block for the general case, so that the conclusion 8^(1/3) = ∛8 = 2 stays on screen for its silence.</p>
+<p>Negative exponents came out of the video, because they do not answer its question. Students bring them from ESO, and class 5 of topic 1 revised them with the row of powers of ten. The zero exponent only appears in the reflection, as something already known.</p>
+<p>The script was reviewed by an independent agent with the channel's rubric, and it did not pass first time. It asked for:</p>
+<ul>
+<li>the root box with its condition from the moment it appears;</li>
+<li>the reason for √9 = 3;</li>
+<li>the positive base stated when it is first used, and the reason for it here and not in another class;</li>
+<li>Newton in short sentences;</li>
+<li>and Kepler with its purpose.</li>
+</ul>
+<p>Its twenty changes have been applied. Every fact has been checked in its original source:</p>
+<ul>
+<li>Newton's letter, in the 1712 edition;</li>
+<li>book V of <em>Harmonices Mundi</em> (1619), for Kepler;</li>
+<li>and Casio's guides, for the power key and what the display shows.</li>
+</ul>
+<p>And every calculation has been checked by running it with Python.</p>
+<p><strong>The words.</strong></p>
+<ul>
+<li>"Radical": a root written with its sign, ⁿ√a.</li>
+<li>"Index" (<em>índice</em>): the small number at the top, n. In the square root it is 2 and is not written.</li>
+<li>"Radicand" (<em>radicando</em>): the number inside, a.</li>
+<li>"nth root" (<em>raíz enésima</em>): the number that, raised to the power n, gives the radicand.</li>
+<li>"Base" and "exponent": in 5⁴, 5 is the base, the number being multiplied, and 4 is the exponent, which counts how many times it is used.</li>
+<li>"Power of a power": (aᵐ)ⁿ.</li>
+</ul>
+<p>The class always says "raising to a half is taking the square root, <strong>the positive one</strong>", so that the sign is not lost.</p>
+<p><em>For readers outside Spain:</em> the Bachillerato is the last two years of secondary school (ages 16–18). Mathematics I is the mathematics of the first year in the science and technology track; ESO is the compulsory secondary stage before it (ages 12–16). Each of Spain's autonomous communities (regions) completes the national curriculum with its own. The video is in Spanish, with English subtitles; the images on this sheet come from the video and keep their Spanish text. In Spain the decimal separator is a comma, so the video writes 1,41 for 1.41 and 9^0,5 for 9^0.5. This sheet uses the English conventions.</p>
+<h2>Curriculum</h2>
+<p>Spain's Royal Decree 243/2022, Mathematics I, a subject of the science and technology track in the first year of Bachillerato (consolidated text in the Official State Gazette, BOE, checked on 26 November 2026). Our translation of the official Spanish text. Times are those of the video.</p>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>What the decree says</th>
+<th>Where the class works on it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Core knowledge A.1</strong> (A. Number sense, 1. Sense of operations)</td>
+<td>"Strategies for operating with real numbers and vectors: mental or written calculation in simple cases and with technological tools in more complicated ones."</td>
+<td>9^0.5 and 2^0.5, with the calculator (2:40); 8^(2/3) and 27^(2/3), in your head and by both routes (10:23, 11:34); √2 · √2 = 2, exactly, without rounding (13:24)</td>
+</tr>
+<tr>
+<td><strong>Core knowledge F.1</strong> (F. Socio-affective sense, 1. Beliefs, attitudes and emotions)</td>
+<td>"Handling error, individually and collectively, as something that mobilises previously acquired knowledge and creates learning opportunities in the mathematics classroom."</td>
+<td>9^0.5 is not half of 9 (2:40), and the rule says why (8:25); √9 ≠ ±3 (4:29); √(−9) is not real (4:59); with a negative base, the rules clash (12:43)</td>
+</tr>
+<tr>
+<td><strong>Core knowledge F.3</strong> (F. Socio-affective sense, 3. Inclusion, respect and diversity)</td>
+<td>"Appreciation of the contribution of mathematics and of the role of mathematicians, men and women, throughout history in the advance of science and technology."</td>
+<td>Newton's 1676 letter, on its printed page: the notation a^(1/2) that students use today (11:58)</td>
+</tr>
+<tr>
+<td><strong>Criterion 1.1</strong></td>
+<td>"To handle some strategies and tools, including digital ones, in modelling and solving problems from everyday life and from science and technology, evaluating their efficiency in each case."</td>
+<td>The calculator, with a prediction (2:25); "better the root first: the numbers stay small" (11:34); Kepler's law, with a planet nine times farther away than the Earth (13:24)</td>
+</tr>
+<tr>
+<td><strong>Criterion 2.1</strong></td>
+<td>"To check the mathematical validity of the possible solutions to a problem, using reasoning and argument."</td>
+<td>8^(2/3) and 27^(2/3), checked by both routes (10:23, 11:34); 1.41 · 1.41 = 1.9881 ≠ 2 (0:05, 13:24); 9^(1/2) = 3, checked with 3 · 3 = 9 (8:25)</td>
+</tr>
+<tr>
+<td><strong>Criterion 5.1</strong></td>
+<td>"To show an integrated view of mathematics, investigating and connecting different mathematical ideas."</td>
+<td>Each rule for radicals comes from a rule for powers (6:15, 9:49), with the same reasoning that gives 5⁰ = 1 (8:52); exercise 3, log₂ √8, brings this topic together with the one on logarithms</td>
+</tr>
+<tr>
+<td><strong>Criterion 8.2</strong></td>
+<td>"To recognise and use mathematical language in different contexts, communicating information with precision and rigour."</td>
+<td>Radical, index and radicand (4:07); the root, a single number, as against the two solutions of an equation (4:29); Newton's notation (11:58)</td>
+</tr>
+<tr>
+<td><strong>Criterion 9.1</strong></td>
+<td>"To face situations of uncertainty, identifying and managing emotions and accepting and learning from error as part of the process of learning mathematics."</td>
+<td>The calculator prediction (2:25), the bet on the empty box (6:32) and the typical mistakes</td>
+</tr>
+</tbody>
+</table>
+<p>Specific competences 1, 2, 5, 8 and 9.</p>
+<p>The class also serves <strong>Mathematics Applied to the Social Sciences I</strong>: "Powers, roots and logarithms: understanding and using their relations to simplify and solve problems" (A.3 of that subject). And it connects with second-year <strong>Physics</strong>: Kepler's third law.</p>
+<p><strong>What students bring.</strong></p>
+<ul>
+<li>From topic 1: that √2 is not a fraction (class 2), the product rule for powers (class 5) and logarithms (classes 5 and 6), for exercise 3.</li>
+<li>From lower secondary (ESO): powers with integer exponents and square roots. Scientific notation, taught from the first to the third year in every autonomous community, already uses 10⁻ⁿ; Valencia, Galicia and Castile and León name powers with integer exponents in the second year.</li>
+<li>Not everyone brings radicals and fractional exponents. Students do in Madrid, the Valencian Community, Galicia and Castile and León; they do not under the national minimum, in Andalusia or in Catalonia. That is why the class teaches them from scratch.</li>
+</ul>
+<h2>How the class is built</h2>
+<p><strong>Video chapters</strong></p>
+<table>
+<thead>
+<tr>
+<th>Minute</th>
+<th>Chapter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://youtu.be/Ld745n1rxzY?t=0">0:00</a></td>
+<td><a href="https://youtu.be/Ld745n1rxzY?t=0">What this topic is about</a></td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/Ld745n1rxzY?t=58">0:58</a></td>
+<td><a href="https://youtu.be/Ld745n1rxzY?t=58">Solutions to the previous class</a></td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/Ld745n1rxzY?t=138">2:18</a></td>
+<td><a href="https://youtu.be/Ld745n1rxzY?t=138">An experiment with a calculator</a></td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/Ld745n1rxzY?t=215">3:35</a></td>
+<td><a href="https://youtu.be/Ld745n1rxzY?t=215">What a root is</a></td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/Ld745n1rxzY?t=332">5:32</a></td>
+<td><a href="https://youtu.be/Ld745n1rxzY?t=332">What you already know</a></td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/Ld745n1rxzY?t=375">6:15</a></td>
+<td><a href="https://youtu.be/Ld745n1rxzY?t=375">A half as an exponent</a></td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/Ld745n1rxzY?t=455">7:35</a></td>
+<td><a href="https://youtu.be/Ld745n1rxzY?t=455">Roots of any index</a></td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/Ld745n1rxzY?t=589">9:49</a></td>
+<td><a href="https://youtu.be/Ld745n1rxzY?t=589">Two thirds as an exponent</a></td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/Ld745n1rxzY?t=718">11:58</a></td>
+<td><a href="https://youtu.be/Ld745n1rxzY?t=718">How Newton wrote it</a></td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/Ld745n1rxzY?t=763">12:43</a></td>
+<td><a href="https://youtu.be/Ld745n1rxzY?t=763">What if the base is negative?</a></td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/Ld745n1rxzY?t=804">13:24</a></td>
+<td><a href="https://youtu.be/Ld745n1rxzY?t=804">What it's for</a></td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/Ld745n1rxzY?t=863">14:23</a></td>
+<td><a href="https://youtu.be/Ld745n1rxzY?t=863">What we've seen</a></td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/Ld745n1rxzY?t=917">15:17</a></td>
+<td><a href="https://youtu.be/Ld745n1rxzY?t=917">Practice and keep thinking</a></td>
+</tr>
+</tbody>
+</table>
+<p>It lasts about 16 minutes (16:24), in 13 chapters, with one thread: what an exponent cannot count, the rule of adding exponents provides. First the mathematics; what it is for, at the end.</p>
+<p>Each rule goes in its yellow box, with its words and its symbols, and then into a column on the right that stays for the whole class. The column lights up the rule used at each step: five rules, and below them, from the moment it is required, the positive base.</p>
+<p>There are:</p>
+<ul>
+<li>three moments with a countdown: the calculator prediction (2:25), the bet (6:32) and the "your turn" (11:20);</li>
+<li>one revision question, with no countdown (5:32);</li>
+<li>and a reflection with a silence (8:52).</li>
+</ul>
+<p>Ximena appears on camera four times: to say hello, with the experiment (2:18), halfway through (9:40) and to say goodbye (16:17).</p>
+<table>
+<thead>
+<tr>
+<th>Chapter</th>
+<th>What happens</th>
+<th>Why this way</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What this topic is about (0:00)</td>
+<td>Ximena says hello: topic 2 begins, computing with real numbers. √2 is not a fraction, so it can never be written out in full with digits: 1.41 · 1.41 = 1.9881, almost 2, but not 2 (0:05). That is why the topic computes in two ways, the exact one and the approximate one; the map of the five classes groups them, with today's highlighted (0:37).</td>
+<td>The first class of a topic says what the topic is about before anything else (ADR-233), and shows the numbered map (ADR-080).</td>
+</tr>
+<tr>
+<td>Solutions to the previous class (0:58)</td>
+<td>2 · log 5 + log 4 = log 100 = 2; log₂ 1000, between 9 and 10, and 9.97 with the change of base (1:24); the bacterium, 20 divisions, 6 h 40 min (1:47).</td>
+<td>Brief, each with its question in view (ADR-112 and 148).</td>
+</tr>
+<tr>
+<td>An experiment with a calculator (2:18)</td>
+<td>Ximena asks students to pick up their calculator. 9, the power key, 0.5: before equals, predict, with a countdown (2:25). It gives 3, not 4.5; 16^0.5 = 4; 2^0.5 comes out as √2 or as 1.4142…, depending on the calculator (2:40). An exponent counts how many times a number is used: what does it mean to use it half a time? The question of the class (3:08).</td>
+<td>The problem before the tool (article 15), with an object students have in their hands and a result they do not expect.</td>
+</tr>
+<tr>
+<td>What a root is (3:35)</td>
+<td>√9 = 3 because 3² = 9; ∛8 = 2 because 2³ = 8; in general, ⁿ√a = b because bⁿ = a, in its box, in the same form, and its condition. The names (4:07). The mistake √9 = ±3: one symbol, a single number (what would √9 + 1 be?); the solutions of x² = 9 are ±√9 (4:29). √(−9) is not real; ∛(−8) = −2 is; with an even index, the radicand non-negative and the root positive (4:59).</td>
+<td>The first thing needed to answer, and the box is born complete: a rule, with its conditions (ADR-188.17).</td>
+</tr>
+<tr>
+<td>What you already know (5:32)</td>
+<td>The question from class 5 of topic 1: 5² · 5⁴ as a single power, with a silence. Base and exponent, by name; six fives on tiles; the product rule in its box, which goes to the column (5:48).</td>
+<td>Retrieving just before using, citing the class by its number and its title, with no countdown (ADR-150 and 160).</td>
+</tr>
+<tr>
+<td>A half as an exponent (6:15)</td>
+<td>You can only count in whole ones, but the rule of adding exponents can be used with a half. The bet, with a countdown (6:32). A half, because 1/2 + 1/2 = 1: 5^(1/2) · 5^(1/2) = 5, and it is positive, like the other powers of 5; below, √5 · √5 = 5, with √5 &gt; 0: the two lines say the same thing, 5^(1/2) = √5 (6:48); the box, and the positive base under the column (7:22).</td>
+<td>The new idea, deduced from a rule already known, in a chain of calculations, with the comparison in view (ADR-236, 237 and 238). The empty form before it is filled.</td>
+</tr>
+<tr>
+<td>Roots of any index (7:35)</td>
+<td>With three thirds and the same two lines (∛8 · ∛8 · ∛8 = 8 below), 8^(1/3) = ∛8 = 2, with a silence; a^(1/2) = √a and a^(1/3) = ∛a, and below them a^(1/n) = ⁿ√a in its box, which contains the one for a half. The answer, applying the rule with the calculator from the experiment: 9^0.5 = 9^(1/2) = √9 = 3 (8:25). The reflection: the same reasoning gives 5⁰ = 1, which students bring from ESO and from class 5 of topic 1; when counting is not enough, the rule says what it is worth. With a silence (8:52). Ximena, halfway through (9:40).</td>
+<td>The question is answered as soon as it can be. A moment to think about what has been done (ADR-099).</td>
+</tr>
+<tr>
+<td>Two thirds as an exponent (9:49)</td>
+<td>The power of a power, counting twos: (2³)² = 2⁶, in its box. 8^(2/3) = 4 by both routes (10:23). a^(m/n) in its box: the bottom number, the index; the top one, the power (10:57). Your turn: 27^(2/3), with a countdown (11:20), and its solution, with a tip: the root first (11:34).</td>
+<td>The rule that topic 1 did not put in a box is boxed before it is used (ADR-144).</td>
+</tr>
+<tr>
+<td>How Newton wrote it (11:58)</td>
+<td>The printed page of his 1676 letter for Leibniz, with a magnifying glass over its lines and the whole quotation translated; only the pairs the voice mentions light up: aa and a², √a and a^(1/2), √(a³) and a^(3/2), 1/a and a⁻¹.</td>
+<td>The students' notation has an author and a date; the voice tells it in short sentences and the screen gives the full text.</td>
+</tr>
+<tr>
+<td>What if the base is negative? (12:43)</td>
+<td>The reason owed since "A half as an exponent". (−9)^(1/2) would be √(−9), which is not real. With −8, the rules clash: (−8)^(1/3) = −2, but 1/3 = 2/6 and (−8)^(2/6) = ⁶√64 = 2. Hence the positive base. ∛(−8) exists; what is not done is to write it as a power.</td>
+<td>The condition a &gt; 0 with its reason, not as small print.</td>
+</tr>
+<tr>
+<td>What it's for (13:24)</td>
+<td>First, computing without rounding: √2 · √2 = 2^(1/2 + 1/2) = 2, exactly, whereas cut off at 1.41 it gives 1.9881. Then Kepler's third law, T = d^(3/2), with two planets going round the Sun at their own pace and an example: d = 9 gives (√9)³ = 27 years. And the frets of a guitar, only mentioned, which belong to class 2.</td>
+<td>The application, at the end and brief: its basis and an example (ADR-145 and 151). And it delivers what the title promises.</td>
+</tr>
+<tr>
+<td>What we've seen (14:23)</td>
+<td>Today's rules, in full and large, each one as it is said, and Kepler's law.</td>
+<td>A summary that covers everything, in the voice and on the board.</td>
+</tr>
+<tr>
+<td>Practice and keep thinking (15:17)</td>
+<td>Three exercises; the open question, with a countdown (15:44); the next class (16:09) and the goodbye (16:17).</td>
+<td>The solutions open the next class.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Bridges with other subjects.</strong></p>
+<ul>
+<li>Second-year Physics: Kepler's third law, T² ∝ d³, which here comes out as T = d^(3/2).</li>
+<li>Music: where each fret of a guitar goes, in class 2.</li>
+</ul>
+<figure><img src="img/p0.jpg" alt="√2 is not a fraction: with 1.41, squaring gives 1.9881, almost 2, but not 2." loading="lazy"><figcaption>√2 is not a fraction: with 1.41, squaring gives 1.9881, almost 2, but not 2.</figcaption></figure>
+<figure><img src="img/p6.jpg" alt="The experiment: 9^0.5 gives 3, the square root of 9, not half of it." loading="lazy"><figcaption>The experiment: 9^0.5 gives 3, the square root of 9, not half of it.</figcaption></figure>
+<figure><img src="img/p11.jpg" alt="What a root is, and when it exists: with an even index, the radicand is non-negative." loading="lazy"><figcaption>What a root is, and when it exists: with an even index, the radicand is non-negative.</figcaption></figure>
+<figure><img src="img/p16.jpg" alt="A half as an exponent: 5^(1/2) · 5^(1/2) = 5¹, so 5^(1/2) = √5." loading="lazy"><figcaption>A half as an exponent: 5^(1/2) · 5^(1/2) = 5¹, so 5^(1/2) = √5.</figcaption></figure>
+<figure><img src="img/p20.jpg" alt="The reflection: the same rule gives 5^(1/2) = √5 and 5⁰ = 1." loading="lazy"><figcaption>The reflection: the same rule gives 5^(1/2) = √5 and 5⁰ = 1.</figcaption></figure>
+<figure><img src="img/p22.jpg" alt="8^(2/3), by both routes." loading="lazy"><figcaption>8^(2/3), by both routes.</figcaption></figure>
+<figure><img src="img/p26.jpg" alt="Newton, in his 1676 letter: roots and reciprocals, written as powers." loading="lazy"><figcaption>Newton, in his 1676 letter: roots and reciprocals, written as powers.</figcaption></figure>
+<figure><img src="img/p27.jpg" alt="With a negative base, the same exponent would give −2 and 2." loading="lazy"><figcaption>With a negative base, the same exponent would give −2 and 2.</figcaption></figure>
+<h2>A plan for a 50-minute lesson</h2>
+<p>Designed for watching the video in class, in sections, with the student worksheet and one scientific calculator per pair.</p>
+<table>
+<thead>
+<tr>
+<th>Minutes</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0–5</td>
+<td>No video, in pairs: "Before watching the video", on the worksheet.</td>
+</tr>
+<tr>
+<td>5–10</td>
+<td>Video up to the experiment. Stop at the prediction (2:25): each pair writes down what they think 9^0.5 will give, and then keys it in.</td>
+</tr>
+<tr>
+<td>10–20</td>
+<td>Video to the end of "A half as an exponent". Stop at the bet (6:32), so that each pair writes down its number before going on, and after the square-root box, to copy it.</td>
+</tr>
+<tr>
+<td>20–28</td>
+<td>Video up to the "your turn" (11:20): each pair works out 27^(2/3) by a different route, and they compare.</td>
+</tr>
+<tr>
+<td>28–36</td>
+<td>Video to the end.</td>
+</tr>
+<tr>
+<td>36–47</td>
+<td>The exercises on the worksheet, or the Kepler activity (below).</td>
+</tr>
+<tr>
+<td>47–50</td>
+<td>Whole-class discussion of the open question.</td>
+</tr>
+</tbody>
+</table>
+<h2>Typical mistakes and how they are handled</h2>
+<ol>
+<li><strong>"√9 = ±3".</strong> It is the class's mistake (4:29). The symbol √ names a single number: if it named two, √9 + 1 would be 4 or −2. ±3 are the two solutions of the equation x² = 9, which is a different question, and they are written x = ±√9. It helps for students to say it aloud: "the square root of nine is three" and "the solutions of x squared equals nine are three and minus three".</li>
+<li><strong>"9^0.5 = 4.5", "a^(1/2) = a/2"</strong> or <strong>4^(3/2) = 6</strong> (multiplying the base by the exponent). It is what the experiment takes apart (2:40), and the class says why (8:25). With the product rule, 9^(1/2) · 9^(1/2) = 9¹ = 9, and 3 · 3 = 9, whereas 4.5 · 4.5 = 20.25. With 4 it is misleading, because 4/2 and √4 are both 2.</li>
+<li><strong>Using the rules with a negative base.</strong> (−8)^(1/3) and (−8)^(2/6) would give −2 and 2 (12:43): that is why the power with a fractional exponent is defined with a positive base. The cube root of −8 does exist and is −2; what is not done is to write it as a power.</li>
+<li><strong>Swapping the index and the power</strong>: 8^(2/3) = ²√(8³) = √512. It is fixed with the sentence in the box: "the bottom number of the fraction is the index". And by checking: √512 ≈ 22.6, not 4.</li>
+<li><strong>"√(−9) = −3".</strong> With an even index, no real number squared gives a negative (4:59). With an odd index it does: ∛(−8) = −2, because (−2)³ = −8.</li>
+<li><strong>"2⁻³ = −8"</strong>, and with fractions, <strong>"16^(−1/2) = −4"</strong>. The video does not deal with it, because negative exponents belong to ESO, but they appear in Newton's letter (a⁻¹ instead of 1/a, 11:58) and on the worksheet. The minus in the exponent does not change the sign: it turns the number upside down, 2⁻³ = 1/2³ = 1/8. The row of powers of two, going left, takes it apart: at each step you divide by two (8, 4, 2, 1, 1/2, 1/4, 1/8), and you never pass through a negative. Likewise, 16^(−1/2) = 1/√16 = 1/4.</li>
+</ol>
+<h2>Questions and solutions</h2>
+<p><strong>In the video</strong></p>
+<ul>
+<li><em>The prediction: what will 9^0.5 give on the calculator?</em> (2:25) 3. Not 4.5: it is the square root of 9, because 3 · 3 = 9. If the calculator is in decimal mode, 2^0.5 comes out as 1.414213562; if it is in maths mode (the factory setting on the Casio ClassWiz series), it comes out as √2.</li>
+<li><em>What you already know: 5² · 5⁴, written as a single power.</em> (5:32, with no countdown) 5⁶: two fives and four fives make six fives.</li>
+<li><em>The bet: what number goes in the box of 5^□ · 5^□ = 5¹?</em> (6:32) 1/2, because the exponents are added and 1/2 + 1/2 = 1.</li>
+<li><em>Your turn: 27^(2/3).</em> (11:20) 9. By one route, (∛27)² = 3² = 9; by the other, ∛(27²) = ∛729 = 9. Better the root first: the numbers stay small.</li>
+</ul>
+<p><strong>The reflection</strong> (8:52). Nobody can use a number half a time, or zero times. But by adding exponents we know what it is worth: 5^(1/2) = √5, and 5⁰ = 1, because 5⁰ · 5³ = 5³. For the classroom: could 5^(1/2) be 2.5? Then 5^(1/2) · 5^(1/2) would give 6.25 and not 5¹, and the product rule would no longer hold; and with it, everything done with powers and logarithms in topic 1. It is the idea that the 19th century called the principle of permanence (see "In depth").</p>
+<p><strong>Practice (the solutions open the next class)</strong></p>
+<ol>
+<li><em>4^(3/2), by both routes, without a calculator.</em> (√4)³ = 2³ = 8, and √(4³) = √64 = 8. <strong>What will come up:</strong> 6 (4 · 3/2).</li>
+<li><em>⁵√(x³), written as a power, with x &gt; 0.</em> x^(3/5): the index, 5, goes at the bottom; the power, 3, on top. <strong>What will come up:</strong> x^(5/3) (the wrong way round).</li>
+<li><em>log₂ √8.</em> √8 = 8^(1/2) = (2³)^(1/2) = 2^(3/2), so log₂ √8 = 3/2. It brings together today's power of a power and the definition of the logarithm from topic 1. <strong>What will come up:</strong> √3 (the root of the logarithm, log₂ 8 = 3) or 3 (forgetting the root).</li>
+</ol>
+<p><strong>From the student worksheet</strong></p>
+<ul>
+<li><em>Before watching the video.</em> 2³ · 2⁴ = 2⁷ = 128. 3² = 9 and (−3)² = 9. √25 = 5, and the numbers that, multiplied by themselves, give 25 are 5 and −5. 1.41 · 1.41 = 1.9881 and 1.414 · 1.414 = 1.999396: neither reaches 2.</li>
+<li><em>The rule, with gaps.</em> ∛64 = 4, because 4 · 4 · 4 = 64, and 64^(2/3) = 4² = 16. Without help: 9^(1/2) = 3; 8^(1/3) = 2; 32^(1/5) = 2; 81^(1/4) = 3 (3⁴ = 81); 1000^(1/3) = 10.</li>
+<li><em>One more, with the rule.</em> 7⁰ · 7² = 7⁰⁺² = 7², so 7⁰ = 1. <strong>What will come up:</strong> 0 (zero times, nothing).</li>
+<li><em>One more, with the mistake.</em> √16 = 4, not ±4: the two solutions are those of x² = 16. 25^(1/2) = √25 = 5, not 12.5.</li>
+<li><em>With the minus sign.</em> 2⁻³ = 1/8, not −8, and 16^(−1/2) = 1/√16 = 1/4.</li>
+<li><em>Kepler, with the calculator.</em> Jupiter, at 5.2 times the distance from the Earth to the Sun: T = 5.2^(3/2) ≈ 11.86 years, almost twelve (NASA gives 11.86). You key in 5.2, the power key, 1.5, =. <strong>What will come up:</strong> 7.8 (5.2 · 1.5) or 140.6 (5.2³).</li>
+</ul>
+<p><strong>Keep thinking.</strong> <em>What would 2 to the power √2 mean?</em> The class leaves it open. For the debate: √2 is not a fraction, so there is no index and no power. But it can be approached with fractions, 1.4, 1.41, 1.414…, and 2 raised to each of them does make sense:</p>
+<ul>
+<li>2^1.4 = 2.639;</li>
+<li>2^1.41 = 2.657;</li>
+<li>2^1.414 = 2.6647…</li>
+</ul>
+<p>They approach 2.66514… 2^√2 is defined as the number they approach, and the rules are preserved. Class 4 of the topic picks this up in one sentence.</p>
+<h2>In depth</h2>
+<p><strong>What the rule forces and what is chosen.</strong> The video says that 5^(1/2) is positive, "like the other powers of five", without deducing it: the deduction confused more than it helped. Here it is. If the product rule is to keep holding, a^(1/2) can <strong>only</strong> be √a or −√a. And the same rule rules out −√a: a^(1/2) = a^(1/4) · a^(1/4) = (a^(1/4))², which cannot be negative. In other words: it is not a matter of choosing one definition among many, but the only one that does not break what came before, sign included. The only convention is that of the symbol: √a names one number, the non-negative one (4:29). And that is enough: with a &gt; 0 and a^(m/n) = ⁿ√(aᵐ), all the rules of powers still hold with fractions, which class 2 checks with the rules for radicals. The same argument gives the rules students bring from ESO: a⁰ = 1, from aⁿ · a⁰ = aⁿ, and a⁻ⁿ = 1/aⁿ, from aⁿ · a⁻ⁿ = a⁰ = 1. That is why the class says "except zero": with base 0, the rule decides nothing, because 0⁰ · 0³ = 0³ holds for any value given to 0⁰.</p>
+<p><strong>The root with an even index: the positive one, or zero.</strong> The class says "the positive one" so that it is heard clearly. Full rigour is "the non-negative one", because √0 = 0. That is why the box writes the condition with "≥": with n even, a ≥ 0 and b ≥ 0.</p>
+<p><strong>The principle of permanence.</strong> The idea of extending an operation so that its laws still hold has a name. George Peacock formulated it in Cambridge in the 1830s: the "principle of the permanence of equivalent forms". Hermann Hankel reworked it in 1867 as the "principle of permanence of formal laws". It is the same idea that leads from the natural numbers to the integers and to fractions, and the one that will give meaning to real exponents.</p>
+<p><strong>Notation, before and after Newton.</strong> The 1676 letter is the one Newton wrote for Leibniz through Oldenburg, and it was printed in the <em>Commercium epistolicum</em> (London, 1712, p. 49). Cajori, in his history of notation, cites it as the place where Newton explains his fractional and negative exponents. Before that edition, John Wallis had already printed this notation of Newton's in his <em>De Algebra tractatus</em> (Oxford, 1693). That is why the class does not say that Newton invented it: only that he already wrote it this way.</p>
+<p><strong>Why the positive base, in more detail.</strong> With a negative base, the power depends on how the fraction is written: (−8)^(1/3) = −2 and (−8)^(2/6) = 2. You could require the fraction in lowest terms, and some textbooks do so for odd indices, but then the power of a power fails: ((−8)²)^(1/6) = 64^(1/6) = 2, whereas (−8)^(2 · 1/6) = (−8)^(1/3) = −2. That is why the power with a fractional exponent is defined with a &gt; 0, and the odd-index root of a negative number is written with its root sign.</p>
+<p><strong>What the calculator shows.</strong> On the Casio ClassWiz series, with its factory setting (maths mode), 2^0.5 comes out as √2; with the key that converts to decimal, or with the display in decimal mode, it comes out as 1.414213562. A calculator without a maths display always shows the decimal. That is why the voice says "depending on the calculator". When you key it in, the decimal comma shows on the screen as a point.</p>
+<p><strong>2^√2, a number with a history.</strong> David Hilbert gave it as an example in the seventh of his 23 problems (1900): is it transcendental, that is, not a solution of any polynomial equation with integer coefficients? Rodion Kuzmin proved it in 1930. The theorem of Gelfond and Schneider (1934) generalised it: a raised to b is transcendental if a and b are algebraic, a is neither 0 nor 1 and b is irrational. Its value is 2.6651441…</p>
+<p><strong>Kepler.</strong> The third law, found in 1618 and published in 1619 in book V of <em>Harmonices Mundi</em>, says that the square of the period is proportional to the cube of the mean distance. With the period in years and the distance in astronomical units (the mean distance from the Earth to the Sun), T = d^(3/2). The class's example is an invented planet at 9 AU: T = 9^(3/2) = (√9)³ = 27 years, with the root first. On the board, the two orbits turn in that ratio: radii 0.55 and 1.05, and periods in the ratio (1.05 / 0.55)^(3/2) ≈ 2.64.</p>
+<h2>A classroom activity</h2>
+<p><strong>Kepler with NASA data</strong> (about 15 minutes, with the calculator). With each planet's mean distance from the Sun in astronomical units (NASA, Planetary Fact Sheet), work out T = d^(3/2) and compare it with its period:</p>
+<ul>
+<li>Venus, d = 0.723 AU, gives 0.615 years (225 days);</li>
+<li>Mars, d = 1.524 AU, gives 1.881 years (687 days);</li>
+<li>Saturn, d = 9.537 AU, gives 29.45 years (NASA gives 29.42).</li>
+</ul>
+<p>Why doesn't it come out exactly? The distances are rounded, and Kepler's law neglects the planet's mass compared with the Sun's.</p>
+<h2>Open resources</h2>
+<table>
+<thead>
+<tr>
+<th>Resource</th>
+<th>What it is</th>
+<th>What for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://archive.org/details/bub_gb_fpcrDHK08c8C"><em>Commercium epistolicum</em>, 1712</a> (Internet Archive)</td>
+<td>The book in which Newton's letter was printed, page 49</td>
+<td>Seeing the whole page of the quotation</td>
+</tr>
+<tr>
+<td><a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/">NASA, Planetary Fact Sheet</a></td>
+<td>Distances and periods of the planets</td>
+<td>The Kepler activity and the worksheet exercise</td>
+</tr>
+<tr>
+<td><a href="https://www.geogebra.org/calculator">GeoGebra</a></td>
+<td>Free graphing calculator</td>
+<td>Checking 8^(2/3) = 4 by both routes and approaching 2^√2 with 2^1.4, 2^1.41, 2^1.414…</td>
+</tr>
+</tbody>
+</table>
+<h2>What the class leaves out, and why</h2>
+<p>The class has one question, why an exponent that is a fraction gives a root, and whatever does not answer it is left out.</p>
+<ul>
+<li><strong>Negative exponents.</strong> They belong to ESO, and class 5 of topic 1 revised them with the row of powers of ten. Here they only appear in Newton's letter, and the worksheet revises them. Zero comes up in the reflection, as something already known.</li>
+<li><strong>Operating with radicals</strong> (multiplying, taking factors out, adding like radicals): class 2, "Working with radicals: when can two roots be added?".</li>
+<li><strong>Rationalising</strong>: class 3.</li>
+<li><strong>Irrational exponents</strong>: they stay in the open question; class 4 picks them up in one sentence.</li>
+<li><strong>Equations with radicals</strong> (topic 4) and <strong>the root function</strong> (topic 12).</li>
+</ul>
+<h2>Sources</h2>
+<ul>
+<li>Royal Decree 243/2022, annex II, Mathematics, consolidated text (BOE, in Spanish): <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2022-5521">https://www.boe.es/buscar/act.php?id=BOE-A-2022-5521</a>.</li>
+<li>Isaac Newton, <em>Epistola prior</em>, 13 June 1676, in <em>Commercium epistolicum D. Johannis Collins et aliorum</em>, London, 1712, p. 49. F. Cajori, <em>A History of Mathematical Notations</em>, vol. 1 (1928), §308. J. Wallis, <em>De Algebra tractatus</em>, in <em>Opera mathematica</em>, vol. II, Oxford, 1693.</li>
+<li>J. Kepler, <em>Harmonices Mundi</em>, Linz, 1619, book V, chap. III. Jupiter: JPL Solar System Dynamics, "Approximate Positions of the Planets", and NASA NSSDC, Planetary Fact Sheet.</li>
+<li>The power key and what the display shows: Casio, guides for the fx-82SP CW and fx-85SP CW, and for the fx-570SP X II and fx-991SP X II.</li>
+<li>The frets: G. U. Varieschi and C. M. Gower, "Intonation and Compensation of Fretted String Instruments", <em>American Journal of Physics</em> 78, 47–55 (2010), arXiv:0906.0127.</li>
+<li>The principle of permanence: "Principle of permanence", Wikipedia; and "Permanence as a Principle of Practice", arXiv:2408.08547.</li>
+<li>2^√2: "Gelfond–Schneider constant", Wikipedia; Wolfram MathWorld, "Gelfond-Schneider Constant"; ProofWiki, "Gelfond-Schneider Constant is Transcendental".</li>
+<li>Every calculation on this sheet has been checked by running it with Python (<code>verificacion-datos.md</code>).</li>
+</ul>
+<h2>About this class</h2>
+<p>GinCol Lab is a free science channel for curious minds. Ximena is an illustrated character, not a real person, and her voice is synthetic: computer-generated with Microsoft Azure AI Speech and not imitating any known person. The board is animated with Manim. The script and this sheet are written by an AI (Claude, by Anthropic) and reviewed by a person before publishing. Every fact has been checked in two sources or in the original, and every calculation by running it. The page from the <em>Commercium epistolicum</em> is in the public domain. The images on this sheet come from the board of the video itself. This English version was translated by the same AI and has not yet been reviewed by a person. If you spot a mistake, tell us: learning also means correcting.</p>
+<p>This sheet is published under a <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0</a> licence: you can copy it, adapt it and use it in your classroom, crediting GinCol Lab.</p>
+<h2>How to cite this sheet</h2>
+<p>GinCol Lab (2026). <em>Computing without rounding: radicals</em>. GinCol Lab teacher sheet: Mathematics I · 1st year of Bachillerato · Topic 2: Computing with real numbers · Class 1 of 5. <a href="https://gincollab.github.io/aula/en/matematicas-i/t02-c1/">https://gincollab.github.io/aula/en/matematicas-i/t02-c1/</a>. CC BY 4.0.</p>
+<p class="pie">GinCol Lab teacher sheet · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://github.com/GinColLab/aula">Source and errata</a></p>
+</main>
+</body>
+</html>
